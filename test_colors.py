@@ -22,7 +22,7 @@ def test_examples():
     # Пример 3
     result3 = darken("#45A1F0", 50)
     print(f"darken('#45A1F0', 20) = {result3}")
-    print(f"Ожидается: #235178")
+    print(f"Ожидается: #225078")
     print(f"Результат: {'ПРОЙДЕН' if result3 == '#225078' else 'НЕ ПРОЙДЕН'}")
     print()
 
